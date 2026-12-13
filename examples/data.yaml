@@ -1,0 +1,7 @@
+path: .
+train: images/train
+names:
+  0: Crack
+  1: Pothole
+  2: Patch-Crack
+  3: Patch-Pothole
